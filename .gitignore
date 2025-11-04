@@ -1,0 +1,39 @@
+# =============================
+#  Python & Bytecode
+# =============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# =============================
+#  Virtual Environment & Env Vars
+# =============================
+venv/
+.env
+.env/
+
+# =============================
+#  Data (keep only the sample)
+# =============================
+# Ignore all CSVs except the sample demo file
+data/**/*.csv
+!data/sample_air_quality.csv
+
+# Ignore raw and processed folders entirely
+data/raw/
+data/processed/
+
+# =============================
+#  Notebooks
+# =============================
+.ipynb_checkpoints/
+
+# =============================
+#  IDE / OS Artifacts
+# =============================
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
